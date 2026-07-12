@@ -1,0 +1,4 @@
+*.apk
+downloads/*.apk
+.DS_Store
+Thumbs.db
